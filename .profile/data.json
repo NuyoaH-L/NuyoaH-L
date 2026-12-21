@@ -1,25 +1,21 @@
 {
- "key": "7656536d",
+ "key": "9b666a84",
  "stars": 0,
- "contributions": 62,
- "repos": 5,
+ "contributions": 63,
+ "repos": 3,
  "followers": 0,
  "languages": [
   [
-   "TypeScript",
-   436000
-  ],
-  [
    "CSS",
-   58875
-  ],
-  [
-   "JavaScript",
-   54784
+   27009
   ],
   [
    "HTML",
-   46020
+   25538
+  ],
+  [
+   "JavaScript",
+   5833
   ],
   [
    "Ruby",
@@ -103,11 +99,15 @@
   ],
   [
    {
-    "c": 7,
+    "c": 4,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -116,41 +116,23 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [],
  "all": [
   {
-   "name": "M3-Style",
-   "url": "https://github.com/nuyoah-l/M3-Style",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "nuyoah-l",
-   "url": "https://github.com/nuyoah-l/nuyoah-l",
+   "url": "https://github.com/NuyoaH-L/nuyoah-l",
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "SNav",
-   "url": "https://github.com/nuyoah-l/SNav",
-   "text": "Fork from imsyy/snav",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
+   "language": "CSS",
    "topics": []
   },
   {
    "name": "nuyoah-l.github.io",
-   "url": "https://github.com/nuyoah-l/nuyoah-l.github.io",
+   "url": "https://github.com/NuyoaH-L/nuyoah-l.github.io",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -159,7 +141,7 @@
   },
   {
    "name": "salmon-xia",
-   "url": "https://github.com/nuyoah-l/salmon-xia",
+   "url": "https://github.com/NuyoaH-L/salmon-xia",
    "text": "",
    "fork": false,
    "stars": 0,
