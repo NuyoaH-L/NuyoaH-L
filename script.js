@@ -63,6 +63,32 @@ if (themeToggle) {
   });
 }
 
+/* -------------------- 头像图片支持 -------------------- */
+
+// 在 index.html 中通过 data-avatar-src 为任意 mdui-avatar 配置图片地址；
+// 地址为空时保持原有文字 / 图标回退；图片不可用时同样回退，不出现破图。
+const avatarElements = Array.from(document.querySelectorAll('mdui-avatar[data-avatar-src]'));
+
+avatarElements.forEach((avatar) => {
+  const src = (avatar.getAttribute('data-avatar-src') || '').trim();
+  if (!src) return;
+
+  // 先离屏预检，确认图片可加载后再写入 src
+  const probe = new Image();
+  probe.decoding = 'async';
+  probe.onload = () => {
+    avatar.setAttribute('src', src);
+    // 图标型头像启用图片时移除 icon，避免图标与图片同时渲染
+    if (avatar.hasAttribute('icon')) {
+      avatar.removeAttribute('icon');
+    }
+  };
+  probe.onerror = () => {
+    // 加载失败：保留原有文字 / 图标回退
+  };
+  probe.src = src;
+});
+
 /* -------------------- 滚动入场动画 -------------------- */
 
 const revealTargets = Array.from(document.querySelectorAll('[data-reveal]'));

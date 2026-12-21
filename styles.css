@@ -20,6 +20,22 @@ body {
   color: rgb(var(--mdui-color-on-surface));
 }
 
+/* 头像图片支持：配置 data-avatar-src 并成功加载后展示图片，隐藏文字回退 */
+mdui-avatar[src] {
+  overflow: hidden;
+}
+
+mdui-avatar[src] .avatar-fallback {
+  display: none;
+}
+
+.avatar-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
 /* 顶部应用栏内的头像尺寸微调 */
 .brand-avatar {
   --shape-corner: var(--mdui-shape-corner-full);
