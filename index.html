@@ -1,355 +1,106 @@
 <!doctype html>
-<html lang="zh-CN" class="mdui-theme-auto">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, shrink-to-fit=no" />
-    <meta name="renderer" content="webkit" />
-    <meta name="description" content="salmon xia.的个人主页 — 前端开发者与设计系统实践者，展示技能、项目与联系方式。" />
-    <title>salmon xia. · 个人主页</title>
-
-    <!-- MDUI 2：官方文档推荐的 CDN 引入方式 -->
-    <link rel="stylesheet" href="https://unpkg.com/mdui@2/mdui.css" />
-    <script src="https://unpkg.com/mdui@2/mdui.global.js" defer></script>
-
-    <!-- Material Icons：文档指定字体 + 备用 CDN -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/material-icons@1.13.14/iconfont/material-icons.css" />
-
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
-  </head>
-
-  <body>
-    <!-- ==================== 顶部应用栏 ==================== -->
-    <mdui-top-app-bar scroll-behavior="elevate">
-      <mdui-avatar
-        class="brand-avatar"
-        label="salmon xia. 的头像"
-        data-avatar-src="https://src.salunar.dpdns.org/img/avatar.webp"
-      ><span class="avatar-fallback">salmon xia.</span></mdui-avatar>
-      <mdui-top-app-bar-title>salmon xia.</mdui-top-app-bar-title>
-
-      <div style="flex-grow: 1"></div>
-
-      <nav class="top-nav" aria-label="主导航">
-        <mdui-button variant="text" href="#about">关于</mdui-button>
-        <mdui-button variant="text" href="#skills">技能</mdui-button>
-        <mdui-button variant="text" href="#projects">项目</mdui-button>
-        <mdui-button variant="text" href="#contact">联系</mdui-button>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f6fc" />
+  <meta name="description" content="salmon xia. 的个人主页，记录技术、设计与日常。" />
+  <title>Salmon Xia — Personal Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "@material/web/": "https://esm.run/@material/web/"
+      }
+    }
+  </script>
+  <script type="module" src="./script.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="salmon xia. 首页"><span class="wordmark-mark">s.</span><span>salunar</span></a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#about">关于</a><a href="#projects">项目</a><a href="#elsewhere">链接</a>
       </nav>
+      <div class="topbar-actions">
+        <span class="availability"><span class="availability-dot"></span> currently exploring</span>
+        <md-icon-button id="theme-toggle" aria-label="切换主题" title="切换主题">
+          <span class="material-symbols-rounded" id="theme-icon">dark_mode</span>
+        </md-icon-button>
+      </div>
+    </header>
 
-      <mdui-button-icon
-        id="theme-toggle"
-        icon="dark_mode"
-        aria-label="切换深浅主题"
-        title="切换深浅主题"
-      ></mdui-button-icon>
-      <mdui-button-icon
-        icon="mail"
-        href="#contact"
-        aria-label="前往联系方式"
-        title="联系方式"
-      ></mdui-button-icon>
-    </mdui-top-app-bar>
-
-    <main>
-      <!-- ==================== Hero ==================== -->
-      <header class="hero" id="home">
-        <div class="hero__decor" aria-hidden="true">
-          <span class="hero__blob hero__blob--one"></span>
-          <span class="hero__blob hero__blob--two"></span>
-          <span class="hero__grid"></span>
-        </div>
-
-        <div class="container hero__inner">
-          <div class="hero__copy" data-reveal>
-            <mdui-chip elevated icon="auto_awesome">开放合作机会</mdui-chip>
-
-            <h1 class="hero__title">
-              你好，我是 <span class="hero__accent">salmon xia.</span>
-            </h1>
-
-            <h2 class="hero__subtitle">本页面内容由AI生成</h2>
-
-            <p class="hero__role">前端开发者 · 设计系统实践者</p>
-
-            <p class="hero__desc">
-              专注于把复杂的问题拆解成清晰、可用的界面。喜欢 Material Design、
-              Web Components 和一切能让产品更自然的细节。
-            </p>
-
-            <div class="hero__actions">
-              <mdui-button
-                variant="filled"
-                icon="folder_open"
-                end-icon="arrow_forward"
-                href="#projects"
-              >
-                查看我的项目
-              </mdui-button>
-              <mdui-button variant="outlined" icon="alternate_email" href="#contact">
-                聊聊合作
-              </mdui-button>
-            </div>
-
-            <div class="hero__social" aria-label="社交链接">
-              <mdui-button-icon icon="code" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"></mdui-button-icon>
-              <mdui-button-icon icon="article" href="https://www.mdui.org/" target="_blank" rel="noopener" aria-label="博客" title="博客"></mdui-button-icon>
-              <mdui-button-icon icon="mail" href="mailto:hello@example.com" aria-label="邮箱" title="邮箱"></mdui-button-icon>
-            </div>
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SPACE ON THE INTERNET</div>
+          <h2>你好，我是<br /><span class="name-accent">salmon xia.</span></h2>
+          <p class="hero-lead">一个喜欢折腾技术、探索设计，<br class="desktop-break" />也愿意为细节多花一点时间的人。</p>
+          <p class="hero-note">在代码与日常之间，收集一些有趣的东西。</p>
+          <div class="hero-actions">
+            <md-filled-button href="https://blog.salunar.top/" target="_blank" rel="noreferrer">
+              <span class="material-symbols-rounded" slot="icon">article</span>阅读我的博客
+            </md-filled-button>
+            <md-outlined-button href="#projects">看看我在做什么</md-outlined-button>
           </div>
-
-          <div class="hero__visual" data-reveal>
-            <div class="hero__ring" aria-hidden="true"></div>
-            <mdui-card class="profile-card" variant="elevated">
-              <div class="profile-card__inner">
-                <mdui-avatar
-                  class="profile-card__avatar"
-                  label="salmon xia. 的头像"
-                  data-avatar-src="https://src.salunar.dpdns.org/img/avatar.webp"
-                ><span class="avatar-fallback">salmon xia.</span></mdui-avatar>
-                <h2 class="profile-card__name">salmon xia.</h2>
-                <p class="profile-card__role">Frontend Engineer</p>
-                <div class="profile-card__chips">
-                  <mdui-chip variant="assist">Material Design</mdui-chip>
-                  <mdui-chip variant="assist">Web Components</mdui-chip>
-                  <mdui-chip variant="assist">TypeScript</mdui-chip>
-                </div>
-                <div class="profile-card__meta">
-                  <mdui-icon name="location_on"></mdui-icon>
-                  <span>Earth</span>
-                </div>
-              </div>
-            </mdui-card>
-
-            <div class="floating-badge floating-badge--top" aria-hidden="true">
-              <mdui-icon name="design_services"></mdui-icon>
-              <span>Design + Code</span>
-            </div>
-            <div class="floating-badge floating-badge--bottom" aria-hidden="true">
-              <span class="pulse-dot"></span>
-              <span>目前不可接新项目</span>
-            </div>
-          </div>
+          <div class="hero-meta"><span class="meta-label">BASED IN</span><span>Somewhere on Earth</span><span class="meta-divider"></span><span class="meta-label">FOCUS</span><span>Web · Open Source · Design</span></div>
         </div>
-
-        <div class="container hero__stats" data-reveal>
-          <div class="stat"><strong>0+</strong><span>年开发经验</span></div>
-          <div class="stat"><strong>0+</strong><span>开源项目</span></div>
-          <div class="stat"><strong>0+</strong><span>技术文章</span></div>
-          <div class="stat"><strong>∞</strong><span>对细节的热爱</span></div>
+        <div class="hero-art" aria-label="抽象渐变装饰图形">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <img class="profile-avatar" src="https://assets.onlyrxn.qzz.io/img/avatar.webp" alt="Salunar 的个人头像" width="220" height="220" fetchpriority="high" /><div class="art-glow"></div>
+          <div class="art-caption"><span>FIG. 01</span><span>STAY CURIOUS</span></div>
+          <div class="art-star star-one">✳</div><div class="art-star star-two">✳</div>
         </div>
-      </header>
+      </section>
 
-      <!-- ==================== 关于我 ==================== -->
-      <section class="section" id="about">
-        <div class="container">
-          <div class="section-heading" data-reveal>
-            <mdui-chip icon="person">关于我</mdui-chip>
-            <h2>不做设计，也懒得写代码</h2>
-            <p>在设计与工程的交界处，寻找恰到好处的平衡。</p>
+      <section class="section about-section" id="about">
+        <div class="section-heading"><div><span class="section-kicker">01 / A SHORT INTRO</span><h2>关于我</h2></div><span class="heading-aside">A work in progress.</span></div>
+        <div class="about-grid">
+          <div class="about-main">
+            <p class="about-statement">我喜欢把复杂的东西<br />整理得<span>简单一点。</span></p>
+            <p class="body-copy">平时会关注前端开发、开源软件与数字产品，也喜欢研究工具背后的设计逻辑。比起追逐新鲜事物，我更在意它是否真正解决问题，以及能否长期、舒服地使用。</p>
           </div>
-
-          <div class="about-grid">
-            <mdui-card class="about-card" variant="filled" data-reveal>
-              <div class="about-card__body">
-                <h3>你好，很高兴认识你</h3>
-                <p>
-                  我是salmon xia.，不是一名前端开发者。过去几年里，我并没有参与过从原型验证到大型产品迭代的任何过程，
-                  形成了自己的判断：好的界面应当让人几乎注意不到它的存在。
-                </p>
-                <p>
-                  我并不关心设计系统、可访问性和性能，也不享受把一团混沌的需求整理成清晰结构的过程。
-                  工作之外，我不会写一些关于交互与工程的笔记，也不会给开源项目提 PR。
-                </p>
-                <mdui-button variant="text" end-icon="arrow_forward" href="#contact">
-                  进一步了解
-                </mdui-button>
-              </div>
-            </mdui-card>
-
-            <mdui-card class="now-card" variant="outlined" data-reveal>
-              <div class="now-card__body">
-                <h3>目前在没有在做</h3>
-                <ul class="now-list">
-                  <li>
-                    <mdui-icon name="build"></mdui-icon>
-                    <div><strong>构建设计系统</strong><span>组件规范与设计令牌落地</span></div>
-                  </li>
-                  <li>
-                    <mdui-icon name="school"></mdui-icon>
-                    <div><strong>持续学习</strong><span>探索 Web Components 与无障碍</span></div>
-                  </li>
-                  <li>
-                    <mdui-icon name="edit_note"></mdui-icon>
-                    <div><strong>写作分享</strong><span>记录实践中的经验与踩坑</span></div>
-                  </li>
-                </ul>
-              </div>
-            </mdui-card>
+          <div class="about-side">
+            <div class="small-card"><span class="material-symbols-rounded">terminal</span><div><strong>Build & learn</strong><span>通过实践理解技术</span></div></div>
+            <div class="small-card"><span class="material-symbols-rounded">palette</span><div><strong>Design details</strong><span>关注界面与交互细节</span></div></div>
+            <div class="small-card"><span class="material-symbols-rounded">public</span><div><strong>Open source</strong><span>喜欢开放、自由的工具</span></div></div>
           </div>
         </div>
       </section>
 
-      <!-- ==================== 技能 ==================== -->
-      <section class="section section--tint" id="skills">
-        <div class="container">
-          <div class="section-heading" data-reveal>
-            <mdui-chip icon="psychology">技能</mdui-chip>
-            <h2>个人能力</h2>
-            <p>从界面实现到工程化，保持全链路的思考能力。</p>
-          </div>
-
-          <div class="skill-grid">
-            <mdui-card class="skill-card" variant="elevated" data-reveal>
-              <mdui-avatar class="skill-card__icon" icon="code" label="前端开发" data-avatar-src=""></mdui-avatar>
-              <h3>前端开发</h3>
-              <p>构建快速、稳定且易维护的 Web 应用。</p>
-              <div class="chip-row">
-                <mdui-chip>TypeScript</mdui-chip>
-                <mdui-chip>Vue / React</mdui-chip>
-                <mdui-chip>CSS Architecture</mdui-chip>
-              </div>
-            </mdui-card>
-
-            <mdui-card class="skill-card" variant="elevated" data-reveal>
-              <mdui-avatar class="skill-card__icon" icon="palette" label="设计系统" data-avatar-src=""></mdui-avatar>
-              <h3>设计系统</h3>
-              <p>用令牌与组件把一致性变成默认状态。</p>
-              <div class="chip-row">
-                <mdui-chip>Material Design 3</mdui-chip>
-                <mdui-chip>Design Tokens</mdui-chip>
-                <mdui-chip>Figma</mdui-chip>
-              </div>
-            </mdui-card>
-
-            <mdui-card class="skill-card" variant="elevated" data-reveal>
-              <mdui-avatar class="skill-card__icon" icon="settings" label="工程化" data-avatar-src=""></mdui-avatar>
-              <h3>工程化</h3>
-              <p>让团队协作更顺畅，让交付更可预测。</p>
-              <div class="chip-row">
-                <mdui-chip>Vite</mdui-chip>
-                <mdui-chip>CI / CD</mdui-chip>
-                <mdui-chip>Testing</mdui-chip>
-              </div>
-            </mdui-card>
-          </div>
+      <section class="section projects-section" id="projects">
+        <div class="section-heading"><div><span class="section-kicker">02 / SELECTED DESTINATIONS</span><h2>常去的地方</h2></div><span class="heading-aside">A few useful links.</span></div>
+        <div class="project-grid">
+          <a class="project-card featured-card" href="https://blog.salunar.top/" target="_blank" rel="noreferrer">
+            <div class="project-top"><span class="project-index">01</span><span class="material-symbols-rounded project-arrow">north_east</span></div>
+            <div class="project-visual blog-visual"><div class="visual-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="visual-lines"><b></b><i></i><i></i><i></i></div><div class="visual-orb"></div></div></div>
+            <div class="project-info"><div><h3>Personal Blog</h3><p>一些技术笔记、想法与记录。</p></div><span class="project-domain">blog.salunar.top</span></div>
+          </a>
+          <a class="project-card" href="#elsewhere">
+            <div class="project-top"><span class="project-index">02</span><span class="material-symbols-rounded project-arrow">north_east</span></div>
+            <div class="project-visual code-visual"><span class="code-symbol">{ }</span><span class="code-caption">MAKE SOMETHING<br />USEFUL.</span></div>
+            <div class="project-info"><div><h3>Things I build</h3><p>正在探索与制作中的小东西。</p></div><span class="project-domain">SIDE PROJECTS</span></div>
+          </a>
         </div>
       </section>
 
-      <!-- ==================== 项目 ==================== -->
-      <section class="section" id="projects">
-        <div class="container">
-          <div class="section-heading" data-reveal>
-            <mdui-chip icon="workspaces">项目</mdui-chip>
-            <h2>精选作品</h2>
-            <p>一些能够代表我工作方式与关注点的项目。</p>
-          </div>
-
-          <div class="project-grid">
-            <mdui-card class="project-card" variant="outlined" clickable data-reveal>
-              <div class="project-card__thumb project-card__thumb--one">
-                <mdui-icon name="dashboard_customize"></mdui-icon>
-              </div>
-              <div class="project-card__body">
-                <h3>Orbit Design System</h3>
-                <p>面向多产品线的组件库与设计令牌体系，统一了 6 个团队的界面语言。</p>
-                <div class="chip-row">
-                  <mdui-chip variant="assist">Web Components</mdui-chip>
-                  <mdui-chip variant="assist">Design Tokens</mdui-chip>
-                </div>
-              </div>
-            </mdui-card>
-
-            <mdui-card class="project-card" variant="outlined" clickable data-reveal>
-              <div class="project-card__thumb project-card__thumb--two">
-                <mdui-icon name="insights"></mdui-icon>
-              </div>
-              <div class="project-card__body">
-                <h3>Flow Analytics</h3>
-                <p>实时数据看板，用渐进式加载与虚拟列表处理十万级数据点。</p>
-                <div class="chip-row">
-                  <mdui-chip variant="assist">TypeScript</mdui-chip>
-                  <mdui-chip variant="assist">Data Viz</mdui-chip>
-                </div>
-              </div>
-            </mdui-card>
-
-            <mdui-card class="project-card" variant="outlined" clickable data-reveal>
-              <div class="project-card__thumb project-card__thumb--three">
-                <mdui-icon name="bolt"></mdui-icon>
-              </div>
-              <div class="project-card__body">
-                <h3>Spark Notes</h3>
-                <p>本地优先的轻量笔记应用，离线可用，支持 Markdown 与双向链接。</p>
-                <div class="chip-row">
-                  <mdui-chip variant="assist">PWA</mdui-chip>
-                  <mdui-chip variant="assist">IndexedDB</mdui-chip>
-                </div>
-              </div>
-            </mdui-card>
-
-            <mdui-card class="project-card" variant="outlined" clickable data-reveal>
-              <div class="project-card__thumb project-card__thumb--four">
-                <mdui-icon name="terminal"></mdui-icon>
-              </div>
-              <div class="project-card__body">
-                <h3>CLI Toolkit</h3>
-                <p>一组提升日常效率的小工具，把重复操作收敛为可复用的命令。</p>
-                <div class="chip-row">
-                  <mdui-chip variant="assist">Node.js</mdui-chip>
-                  <mdui-chip variant="assist">DX</mdui-chip>
-                </div>
-              </div>
-            </mdui-card>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================== 联系 ==================== -->
-      <section class="section section--tint" id="contact">
-        <div class="container">
-          <mdui-card class="contact-card" variant="filled" data-reveal>
-            <div class="contact-card__intro">
-              <mdui-chip icon="forum">保持联系</mdui-chip>
-              <h2>有想法？一起聊聊</h2>
-              <p>无论是项目合作、技术交流，还是单纯打个招呼，都欢迎联系我。</p>
-              <mdui-button
-                id="copy-email"
-                variant="filled"
-                icon="content_copy"
-              >
-                复制邮箱
-              </mdui-button>
-            </div>
-
-            <div class="contact-card__links">
-              <a class="contact-link" href="mailto:hello@example.com">
-                <mdui-avatar icon="mail" label="邮箱" data-avatar-src=""></mdui-avatar>
-                <span class="contact-link__text"><strong>邮箱</strong><small>hello@example.com</small></span>
-                <mdui-icon name="arrow_forward"></mdui-icon>
-              </a>
-              <a class="contact-link" href="https://github.com/" target="_blank" rel="noopener">
-                <mdui-avatar icon="code" label="GitHub" data-avatar-src=""></mdui-avatar>
-                <span class="contact-link__text"><strong>GitHub</strong><small>github.com/your-name</small></span>
-                <mdui-icon name="arrow_forward"></mdui-icon>
-              </a>
-              <a class="contact-link" href="https://www.mdui.org/" target="_blank" rel="noopener">
-                <mdui-avatar icon="article" label="博客" data-avatar-src=""></mdui-avatar>
-                <span class="contact-link__text"><strong>博客</strong><small>阅读我的文章</small></span>
-                <mdui-icon name="arrow_forward"></mdui-icon>
-              </a>
-            </div>
-          </mdui-card>
+      <section class="section elsewhere-section" id="elsewhere">
+        <div class="section-heading"><div><span class="section-kicker">03 / ELSEWHERE</span><h2>在别处找到我</h2></div></div>
+        <div class="social-row">
+          <a class="social-link" href="https://blog.salunar.top/" target="_blank" rel="noreferrer"><span class="material-symbols-rounded">edit_note</span><span><strong>Blog</strong><small>Writing & notes</small></span><span class="material-symbols-rounded social-arrow">arrow_outward</span></a>
+          <a class="social-link" href="https://github.com/nuyoah-l" target="_blank" rel="noreferrer"><span class="social-github">GH</span><span><strong>GitHub</strong><small>Code & open source</small></span><span class="material-symbols-rounded social-arrow">arrow_outward</span></a>
+          <a class="social-link" href="mailto:salunar@duck.com"><span class="material-symbols-rounded">mail</span><span><strong>Email</strong><small>salunar@duck.com</small></span><span class="material-symbols-rounded social-arrow">arrow_outward</span></a>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container footer__inner">
-        <span>© <span id="year">2026</span> salmon xia. · 保留所有权利</span>
-        <span>Built with <a href="https://www.mdui.org/zh-cn/docs/2/" target="_blank" rel="noopener">MDUI 2</a></span>
-      </div>
-    </footer>
-  </body>
+    <footer class="footer"><a class="footer-mark" href="#home">s.</a><span>Made with curiosity and a little patience.</span><span class="copyright">© <span id="year"></span> SALUNAR</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
 </html>
