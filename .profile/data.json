@@ -1,21 +1,21 @@
 {
- "key": "9b666a84",
+ "key": "7c57150b",
  "stars": 0,
- "contributions": 63,
+ "contributions": 65,
  "repos": 3,
  "followers": 0,
  "languages": [
   [
    "CSS",
-   27009
+   27323
   ],
   [
    "HTML",
-   25538
+   17572
   ],
   [
    "JavaScript",
-   5833
+   2569
   ],
   [
    "Ruby",
@@ -104,7 +104,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 6,
     "day": 21,
     "today": true
    },
