@@ -23,10 +23,10 @@
   ],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "",
-    "subtitle": "I build interfaces and small useful tools.",
+    "name": "salmon xia.",
+    "subtitle": "",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "cookie",
     "chips": [
       {
         "icon": "location_on",
@@ -34,7 +34,7 @@
       },
       {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "TypeScript "
       }
     ]
   },
@@ -43,15 +43,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Student"
       },
       {
         "icon": "code",
-        "label": "Mostly frontend"
+        "label": "frontend"
       },
       {
         "icon": "palette",
-        "label": "Into Material Design"
+        "label": "Material Design"
       }
     ]
   },
@@ -121,16 +121,12 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "icon": "brand:gmail",
+        "url": "mailto:salunar@duck.com"
       },
       {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "icon": "brand:github",
+        "url": "https://github.com/nuyoah-l"
       }
     ],
     "variant": "chip",
