@@ -1,21 +1,21 @@
 {
- "key": "fdc9ad1d",
+ "key": "8f8c6e40",
  "stars": 0,
- "contributions": 19,
- "repos": 2,
+ "contributions": 21,
+ "repos": 3,
  "followers": 0,
  "languages": [
   [
-   "CSS",
-   16414
+   "TypeScript",
+   147996
   ],
   [
    "HTML",
-   7732
+   7897
   ],
   [
    "JavaScript",
-   2569
+   3277
   ]
  ],
  "days": [
@@ -105,7 +105,7 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 7,
     "day": 22,
     "today": true
    },
@@ -122,12 +122,21 @@
  "pins": [],
  "all": [
   {
+   "name": "picgo-webp-converter",
+   "url": "https://github.com/NuyoaH-L/picgo-webp-converter",
+   "text": "自从Picgo更新到3.X之后，我能够找到的图片压缩插件大多失效，所以用AI搓了一个。",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "nuyoah-l",
    "url": "https://github.com/NuyoaH-L/nuyoah-l",
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "CSS",
+   "language": "HTML",
    "topics": []
   },
   {
