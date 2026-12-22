@@ -21,7 +21,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "salmon xia.",
-    "subtitle": "That's Right Mo",
+    "subtitle": "That's right, Morty! Let's go!",
     "typing": true,
     "avatarShape": "cookie",
     "chips": [
@@ -88,8 +88,8 @@
             "label": "GitHub"
           },
           {
-            "icon": "brand:ubuntu",
-            "label": "Ubuntu"
+            "icon": "brand:debian",
+            "label": "Debian"
           },
           {
             "icon": "brand:vscodium",
