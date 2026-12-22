@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "login": "nuyoah-l",
+  "login": "NuyoaH-L",
   "seed": "#273749",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -17,14 +17,11 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "stack",
-    "projects"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "salmon xia.",
-    "subtitle": "",
+    "subtitle": "That's Right Mo",
     "typing": true,
     "avatarShape": "cookie",
     "chips": [
@@ -34,7 +31,7 @@
       },
       {
         "icon": "code",
-        "label": "TypeScript "
+        "label": "None"
       }
     ]
   },
@@ -42,12 +39,12 @@
     "title": "About me",
     "items": [
       {
-        "icon": "person",
-        "label": "Student"
+        "icon": "code",
+        "label": "None"
       },
       {
-        "icon": "code",
-        "label": "frontend"
+        "icon": "person",
+        "label": "Student"
       },
       {
         "icon": "palette",
@@ -62,16 +59,20 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
+            "icon": "brand:c",
+            "label": "C"
           },
           {
-            "icon": "brand:react",
-            "label": "React"
+            "icon": "brand:astro",
+            "label": "Astro"
           },
           {
             "icon": "brand:python",
             "label": "Python"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
           }
         ]
       },
@@ -83,12 +84,16 @@
             "label": "Git"
           },
           {
-            "icon": "brand:figma",
-            "label": "Figma"
+            "icon": "brand:github",
+            "label": "GitHub"
           },
           {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
+            "icon": "brand:ubuntu",
+            "label": "Ubuntu"
+          },
+          {
+            "icon": "brand:vscodium",
+            "label": "VSCodium"
           }
         ]
       }
@@ -122,11 +127,15 @@
     "items": [
       {
         "icon": "brand:gmail",
-        "url": "mailto:salunar@duck.com"
+        "url": "salunar@duck.com"
       },
       {
-        "icon": "brand:github",
-        "url": "https://github.com/nuyoah-l"
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
       }
     ],
     "variant": "chip",
@@ -138,7 +147,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://www.salunar.top",
         "style": "filled"
       },
       {
@@ -147,6 +156,7 @@
         "url": "",
         "style": "tonal"
       }
-    ]
+    ],
+    "card": true
   }
 }
