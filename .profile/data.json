@@ -1,5 +1,5 @@
 {
- "key": "3499add1",
+ "key": "1bcdb492",
  "stars": 0,
  "contributions": 30,
  "repos": 3,
@@ -97,9 +97,13 @@
    {
     "c": 2,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
